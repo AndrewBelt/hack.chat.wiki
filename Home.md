@@ -1,0 +1,1 @@
+The minimum version of node required to install this locally is .12.* , to install versions past the default .10.4 on ubuntu use nvm as shown in this tutorial https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ubuntu-14-04-server.
