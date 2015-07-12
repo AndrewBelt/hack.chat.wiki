@@ -2,7 +2,7 @@ The minimum version of node required to install hack.chat locally is .12.* , to 
 
 ***
 
-   first install dependencies with
+   First install dependencies with
      `sudo apt-get update
      sudo apt-get install build-essential libssl-dev`
    Then copy nvm install script from github and execute
